@@ -2,7 +2,7 @@
 title: "2025年の KyoshinEewViewer for ingen のアップデートまとめ"
 category: "プログラミング"
 tags: ["設計"]
-date: 2025-12-13 09:00:00 +09:00
+date: 2025-12-13 05:00:00 +09:00
 ---
 
 この記事は [防災アプリ開発 Advent Calendar 2025](https://adventar.org/calendars/11308) の10日目の記事です。<br>
