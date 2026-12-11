@@ -2,7 +2,7 @@
 title: "seismometer の WiFi 対応について"
 category: "プログラミング"
 tags: []
-date: 2026-12-12 03:00:00 +09:00
+date: 2026-12-12 02:00:00 +09:00
 ---
 
 この記事は [【第2枠】防災アプリ開発 Advent Calendar 2026](https://adventar.org/calendars/12918) の11日目の記事です。
